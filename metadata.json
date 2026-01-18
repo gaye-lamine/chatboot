@@ -1,0 +1,5 @@
+{
+  "name": "Gemini StreamChat Pro",
+  "description": "A high-performance real-time chatbot application featuring Gemini 3 streaming responses, Socket.IO integration, and a sleek modern UI.",
+  "requestFramePermissions": []
+}
